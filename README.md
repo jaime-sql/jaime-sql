@@ -1,16 +1,141 @@
-## Hi there 👋
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:07111F,40:0F766E,100:22D3EE&amp;height=190&amp;section=header&amp;text=Jaime%20Garcia&amp;fontSize=54&amp;fontColor=F0FDFA&amp;fontAlignY=36&amp;desc=Hola%2C%20soy%20Jaime%20%C2%B7%20Data%20%26%20AI%20from%20El%20Salvador&amp;descSize=18&amp;descAlignY=56&amp;animation=fadeIn"
+    alt="Jaime Garcia, data and AI engineer from El Salvador"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=28&amp;duration=3200&amp;pause=900&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=980&amp;height=70&amp;lines=Hola%2C+soy+Jaime;Data+%26+AI+engineer+from+El+Salvador;SQL%2C+lakehouses%2C+and+AI+agents;Databricks+and+Microsoft+Fabric+ambassador;Microsoft+Data+Community+El+Salvador;Hackathon+builder"
+      alt="Animated intro: Hola, soy Jaime"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <b>Hola, soy Jaime.</b> I build data platforms and AI systems from El Salvador, and I like work that moves from a query to a decision.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/El%20Salvador-0F766E?style=for-the-badge" alt="El Salvador" />
+  <img src="https://img.shields.io/badge/Data%20%26%20AI-07111F?style=for-the-badge" alt="Data and AI" />
+  <img src="https://img.shields.io/badge/Hackathon%20builder-134E4A?style=for-the-badge" alt="Hackathon builder" />
+</p>
+
+## About me
+
+- Data and AI engineer from El Salvador, and a hackathon builder.
+- Lead of the **Microsoft Data Community El Salvador**, and **Databricks** community chapter lead in El Salvador.
+- Ambassador for **Databricks** and for **Microsoft Fabric**.
+- Currently pursuing **Microsoft DP-800** (SQL AI Developer) and **Google Cloud Professional Cloud Architect**.
+
+## Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,nextjs,azure,gcp,supabase&amp;theme=dark" alt="Python, TypeScript, Next.js, Azure, Google Cloud, Supabase" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&amp;logo=microsoftsqlserver&amp;logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&amp;logo=apachespark&amp;logoColor=white" alt="PySpark" />
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&amp;logo=databricks&amp;logoColor=white" alt="Databricks" />
+  <img src="https://img.shields.io/badge/Microsoft%20Fabric-0F766E?style=for-the-badge&amp;logo=microsoft&amp;logoColor=white" alt="Microsoft Fabric" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&amp;logo=powerbi&amp;logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Vertex%20AI-4285F4?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=white" alt="Vertex AI" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/AI%20agents%20%2F%20LLMs-22D3EE?style=for-the-badge" alt="AI agents and LLMs" />
+</p>
+
+## Featured work
+
+| Project | Focus |
+| --- | --- |
+| [personal-expenses-demo](https://github.com/jaime-sql/personal-expenses-demo) | Gmail bank alerts into Databricks Unity Catalog and a Lakeview dashboard |
+| [agroclima-agent](https://github.com/jaime-sql/agroclima-agent) | Coffee-rust risk agent for El Salvador on Nebius and NVIDIA |
+| [data-quality-forge](https://github.com/jaime-sql/data-quality-forge) | Hands-on data quality work with Spark |
+| [cinead-studio](https://github.com/jaime-sql/cinead-studio) | Commercial production studio on Google Cloud Vertex AI |
+| [concapan-2026-program](https://github.com/jaime-sql/concapan-2026-program) | Mobile-friendly program for CONCAPAN 2026 |
+| [snapmenu-builderday](https://github.com/jaime-sql/snapmenu-builderday) | Paper menu to live orders, built for Supabase Builder Day |
+| [boda-lista](https://github.com/jaime-sql/boda-lista) | Hybrid on-device and cloud wedding helper |
+
+## GitHub Analytics
+
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jaime-sql&amp;theme=tokyonight"
+    alt="GitHub profile details"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jaime-sql&amp;theme=tokyonight"
+    alt="GitHub stats"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jaime-sql&amp;theme=tokyonight"
+    alt="Repositories per language"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=jaime-sql&amp;theme=tokyonight&amp;hide_border=true"
+    alt="GitHub contribution streak"
+  />
+</p>
+
+## Connect
+
+<p align="center">
+  <a href="https://github.com/jaime-sql">
+    <img src="https://img.shields.io/badge/GitHub-jaime--sql-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile" />
+  </a>
+</p>
 
 <!--
-**jaime-sql/jaime-sql** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  Social placeholders. The public GitHub profile for jaime-sql currently lists
+  no LinkedIn, X, website, or email URL, so those links are not published here.
+  Replace the REPLACE_WITH_HANDLE values and uncomment a line only after the
+  exact public URL is confirmed.
 
-Here are some ideas to get you started:
+  LinkedIn:
+  <a href="https://www.linkedin.com/in/REPLACE_WITH_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+  X:
+  <a href="https://x.com/REPLACE_WITH_HANDLE"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 -->
+
+## Contribution snake
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/jaime-sql/jaime-sql/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/jaime-sql/jaime-sql/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="Contribution snake animation"
+      src="https://raw.githubusercontent.com/jaime-sql/jaime-sql/output/github-contribution-grid-snake.svg"
+    />
+  </picture>
+</p>
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:07111F,40:0F766E,100:22D3EE&amp;height=100&amp;section=footer"
+    alt=""
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  Gracias por pasar. Thanks for stopping by.
+</p>
