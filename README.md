@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:07111F,40:0F766E,100:22D3EE&amp;height=190&amp;section=header&amp;text=Jaime%20Garcia&amp;fontSize=54&amp;fontColor=F0FDFA&amp;fontAlignY=36&amp;desc=Hola%2C%20soy%20Jaime%20%C2%B7%20Data%20%26%20AI%20from%20El%20Salvador&amp;descSize=18&amp;descAlignY=56&amp;animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:07111F,40:0F766E,100:22D3EE&amp;height=190&amp;section=header&amp;text=Jaime%20Garcia&amp;fontSize=54&amp;fontColor=F0FDFA&amp;fontAlignY=36&amp;desc=Hola%2C%20soy%20Jaime%20%C2%B7%20Data%20and%20AI%20from%20El%20Salvador&amp;descSize=18&amp;descAlignY=56&amp;animation=fadeIn"
     alt="Jaime Garcia, data and AI engineer from El Salvador"
     width="100%"
   />
